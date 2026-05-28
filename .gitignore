@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Conda env
+env/
+venv/
+.venv/
+
+# Chroma vector DB (large binary files)
+chroma_db/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Resources (runtime checkpoint)
+resources/checkpoint.db*
+agent/resources/checkpoint.db*
